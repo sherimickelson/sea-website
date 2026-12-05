@@ -8,18 +8,23 @@ The mission of the UCAR Software Engineering Assembly is to foster a sense of co
 
 The SEA Steering Committee is currently comprised by the following members from across the organization:
 
-* Janine Aquino
-* Orhan Eroglu
-* Ward Fisher
+* Janine Aquino (NCAR/EOL)
+* Orhan Eroglu (NCAR/CISL)
+* Ward Fisher (UCP/UNIDATA)
+* Erik Johnson (NCAR/EOL)
+* Jesse Nusbaumer (chair, NCAR/CGD)
+* Paul Prestopnik (NCAR/RAL)
+* Sam Rabin (NCAR/CGD)
+* Sam Scalise (admin support, NCAR/CISL)
+* Kyle Shores (NCAR/ACOM)
+* Marlee Smith (NCAR/CISL)
+* Sheri Voelz (NCAR/CISL)
+* Haiying Xu (NCAR/CISL)
+
+### Committee Alumni
+
+* Brian Vanderwende (ex-chair)
 * Katelyn FitzGerald
-* Erik Johnson
-* Jesse Nusbaumer
-* Sam Rabin
-* Kyle Shores
-* Marlee Smith
 * Negin Sobhani
-* Supreeth Suresh
-* Brian Vanderwende
-* Sheri Voelz
 
 To contact the Steering Committee, please send an email to <sea_committee@ucar.edu> or reach out us on Slack.

@@ -1,5 +1,13 @@
 authors:
   vanderwb:
     name: Brian Vanderwende
-    description: SEA Chair
+    description: SEA Steering Committee
     avatar: assets/authors/vanderwb.jpg
+  haiyingx:
+    name: Haiying Xu
+    description: SEA Steering Committee
+    avatar: assets/authors/haiyingx.jpg
+  nusbaume:
+    name: Jesse Nusbaumer
+    description: SEA Steering Committee
+    avatar: assets/authors/nusbaume.jpg

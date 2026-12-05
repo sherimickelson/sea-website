@@ -21,13 +21,14 @@ watch:
 validation:
   nav:
     not_found: warn             # check if stubs exist or not!
-    omitted_files: ignore       # check for files that exist without any links to them in nav
+    omitted_files: warn         # check for files that exist without any links to them in nav
     absolute_links : warn       # check for absolute links -- pointers to outside htmls in nav
 
   links:
-    not_found: ignore           # check for broken links inside mds. (to be activated later!)
-    absolute_links : ignore     # check for absolute links -- pointers to outside htmls in files (to be activated later!)
-    unrecognized_links: ignore  # unrecognized relative links (to be activated later!)
+    not_found: warn             # check for broken links inside mds. (to be activated later!)
+    absolute_links : warn       # check for absolute links -- pointers to outside htmls in files (to be activated later!)
+    unrecognized_links: warn    # unrecognized relative links (to be activated later!)
+    anchors: warn
 
 # ------------------------------------
 # ----------- content ----------------
@@ -38,12 +39,16 @@ nav:
     - index.md
   - ISS Conference:
     - iss/index.md
+    - 2026:
+      - Conference: iss/2026/index.md
+      - Program: iss/2026/program.md
+      - Proceedings: iss/2026/proceedings.md
     - 2025: 
-      - Conference: iss/2025.md
-      - Program: iss/2025-program.md
-      - Proceedings: iss/2025-proceedings.md
+      - Conference: iss/2025/index.md
+      - Program: iss/2025/program.md
+      - Proceedings: iss/2025/proceedings.md
     - 2024: 
-      - Conference: iss/2024.md
+      - Conference: iss/2024/index.md
   - Events:
     - events/index.md
     - Open Discussions: events/discussions.md
@@ -54,7 +59,6 @@ nav:
     - Mailing List: community/listserv.md
   - About Us:
     - about/index.md
-    - Legacy Site Archive: archive/index.md
 
 # ------------------------------------
 # -- configuration - themes
@@ -180,7 +184,7 @@ plugins:
   - redirects:
       redirect_maps:
         'conference/index.md': 'iss/index.md'
-        'conference/2024.md': 'iss/2024.md'
+        'conference/2024.md': 'iss/2024/index.md'
 
 # ------------------------------------
 # -- configuration - extras
